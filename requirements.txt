@@ -1,0 +1,31 @@
+# Book Translation System - Requirements
+# API Framework
+fastapi>=0.109.0
+uvicorn[standard]>=0.27.0
+python-multipart>=0.0.6
+
+# Database
+sqlalchemy>=2.0.25
+psycopg2-binary>=2.9.9
+alembic>=1.13.1
+
+# Queue System
+redis>=5.0.1
+rq>=1.16.0
+
+# Document Processing
+PyPDF2>=3.0.1
+ebooklib>=0.18
+beautifulsoup4>=4.12.3
+
+# LLM API
+anthropic>=0.18.0
+openai>=1.12.0
+
+# Utilities
+python-dotenv>=1.0.0
+pydantic>=2.5.3
+pydantic-settings>=2.1.0
+
+# Optional: Token counting
+tiktoken>=0.6.0

@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv
+
+# Environment variables
+.env
+
+# Storage
+storage/uploads/*
+storage/processed/*
+storage/translations/*
+!storage/uploads/.gitkeep
+!storage/processed/.gitkeep
+!storage/translations/.gitkeep
+
+# Database
+*.db
+*.sqlite3
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Old project files (to be removed)
+dark_magic_demo.py
+dark_magic_simulator.py
+examples/pong.py
